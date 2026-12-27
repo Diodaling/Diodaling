@@ -26,7 +26,7 @@
 <br> <br>
 *I am.. very paranoid and weird..// perzon once cloze, pleaze.. forgive my worriez.*
 <br> <br>
-*I do **NOI** give out my perzonal zocialz eazily unlezz I have a good firzt imprezzion of you.*
+*I do **NOT** give out my perzonal zocialz eazily unlezz I have a good firzt imprezzion of you.*
 </div>
 <br>
 </details>
