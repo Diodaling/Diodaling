@@ -25,6 +25,8 @@
 *I alzo tend to **overzhare**.. A LOT.. whenever I get to talk...// ! Zo.. be aware to hear a life-ztory !*
 <br> <br>
 *I am.. very paranoid and weird..// perzon once cloze, pleaze.. forgive my worriez.*
+<br> <br>
+*I do **NOI** give out my perzonal zocialz eazily unlezz I have a good firzt imprezzion of you.*
 </div>
 <br>
 </details>
